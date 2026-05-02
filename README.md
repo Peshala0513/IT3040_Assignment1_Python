@@ -9,7 +9,7 @@ in a browser, types each input, clicks the Transliterate button, captures the ou
 and writes the Actual Output and Status back into the Excel file automatically.
 
 ## Target Application
-- **URL:** https://www.swifttranslator.com/
+- **URL:** https://www.swifttranslator.com/ (Note: if this site is unavailable, use https://www.pixelssuite.com/chat-translator as an alternative)
 - **Function:** Singlish (romanized Sinhala) to Sinhala script transliteration
 
 ## Technologies Used
@@ -44,7 +44,7 @@ and writes the Actual Output and Status back into the Excel file automatically.
 Place your Excel test case file in the same folder as `test_automation.py`, then run:
 
 ```
-python test_automation.py --excel "IT23864092- Test cases.xlsx" --url "https://www.swifttranslator.com/" --wait-ms 5000 --type-delay-ms 80 --slow-mo-ms 200 --save-every 1 --keep-open
+python test_automation.py --excel "IT23864092- Test cases.xlsx" --url "https://www.swifttranslator.com/ (Note: if this site is unavailable, use https://www.pixelssuite.com/chat-translator as an alternative)" --wait-ms 5000 --type-delay-ms 80 --slow-mo-ms 200 --save-every 1 --keep-open
 ```
 
 ### Command Arguments
